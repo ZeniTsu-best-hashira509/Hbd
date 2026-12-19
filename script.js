@@ -9,5 +9,5 @@ cakeImage.addEventListener('error', () => {
 });
 
 // Petit clin d'œil dans la console
-console.log("%c🎂 Joyeux anniversaire, Yumeko !", "color:#facc15; font-size:16px; font-weight:bold;");
-console.log("%cFait avec 🧡 par zenitsu hashira", "color:#888; font-size:12px;");
+console.log("%c🎂 𝐇𝐁𝐃 𝐅𝐚𝐭𝐢𝐦𝐚𝐚𝐚𝐚", "color:#facc15; font-size:16px; font-weight:bold;");
+console.log("%cMade with 🧡 by Z3niTsu H.ira", "color:#888; font-size:12px;");
